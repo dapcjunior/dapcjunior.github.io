@@ -1,93 +1,45 @@
 <!DOCTYPE html>
-
-<html lang="pt-br">
-
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Daniel Pereira Campos Júnior | Portfólio</title>
-    <link rel="stylesheet" href="/css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dapc Junior | Currículo Interativo</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
-    <header class="cabecalho">
+  <header>
+    <div>
+      <h1>Dapc Junior</h1>
+      <p>Desenvolvedor em formação | Portfólio & Currículo</p>
+    </div>
+    <button onclick="document.body.classList.toggle('dark')">🌓 Alternar Tema</button>
+  </header>
 
-        <!-- Nome e menu -->
+  <section class="card">
+    <h2>Sobre Mim</h2>
+    <p>Em transição/construção de carreira na área de tecnologia, focado em aprender na prática e resolver problemas reais.</p>
+  </section>
 
-        <h1>Daniel Pereira Campos Junior</h1>
-        <p>
-            Estudante de Analises e Desenvolvimento de sistemas.
-        </p>
-        <nav class="menu">
-            <ul>
-                <li><a href="#top">home</a></li>
-                <li><a href="#habilidades">habilidades</a></li>
-                <li><a href="#projetos">projetos</a></li>
-                <li><a href="#sobre">sobre</a></li>
-                <li><a href="#contato">contato</a></li>
-            </ul>
-        </nav>
+  <section class="card">
+    <h2>Habilidades (Clique para filtrar)</h2>
+    <button onclick="filtrar('todos')">Todas</button>
+    <button onclick="filtrar('front')">Front-end</button>
+    <button onclick="filtrar('back')">Back-end</button>
+    
+    <div id="skills" class="skills-container">
+      <span class="tag front">HTML5</span>
+      <span class="tag front">CSS3</span>
+      <span class="tag front">JavaScript</span>
+      <span class="tag back">Git & GitHub</span>
+    </div>
+  </section>
 
-    </header>
-
-    <figure>
-        <img src="img/foto-perfil.jpg" alt="Foto Daniel Pereira campos Junior">
-        <figcaption>Daniel Pereira Campos junior</figcaption>
-    </figure>
-
-    <main>
-
-        <section id="habilidades">
-            <h2>Minhas Habilidades</h2>
-            <p>
-
-            </p><a href="#top">Voltar</a>
-        </section>
-
-        <section id="projetos">
-            <h2>Meus Projetos</h2>
-        </section>
-
-        <section id="sobre">
-            <h2>Sobre min</h2>
-        </section>
-
-        <section id="contato">
-            <h2>Entre em contato</h2>
-
-            <a href="mailto:danielpereiracamposjunior@gmail.com?subject=Contato%20sobre%20seu%20portfólio">
-                danielpereiracamposjunior@hotmail.com <br>
-                Envie um e-mail
-            </a>
-            <p>
-                📱
-                <a href="https://wa.me/5519983180517" target="_blank" rel="noopener noreferrer">
-                    WhatsApp (19) 999 174 286
-                </a>
-            </p>
-
-            <p>
-                💻
-                <a href="https://github.com/dapcjunior" target="_blank" rel="noopener noreferrer">
-                    GitHub
-                </a>
-            </p>
-
-            <p>
-                💼
-                <a href="https://www.linkedin.com/in/seuusuario" target="_blank" rel="noopener noreferrer">
-                    LinkedIn
-                </a>
-            </p>
-
-        </section>
-
-    </main>
-
-    <footer>
-        <p>&copy; 2026 Daniel Pereira Campos Júnior</p>
-    </footer>
-
+  <script>
+    function filtrar(categoria) {
+      document.querySelectorAll('#skills .tag').forEach(tag => {
+        tag.style.display = (categoria === 'todos' || tag.classList.contains(categoria)) ? 'inline-block' : 'none';
+      });
+    }
+  </script>
 </body>
-
 </html>
