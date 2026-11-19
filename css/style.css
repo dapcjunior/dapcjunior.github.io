@@ -1,109 +1,76 @@
-@charset "UTF-8";
-
-*
-{
-  text-decoration: none;
-  margin: 0px;
-  padding: 0px;
-  list-style: none; 
+/* 1. Variáveis de Cores (Tema Claro padrão) */
+:root {
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --text: #0f172a;
+  --accent: #2563eb;
 }
 
-body 
-{
-  font-family: "Arial", sans-serif;
-  background-color: #dddddd;
-  color: rgba(0,0,0,1);
-
+/* 2. Sobrescrita de Variáveis (Quando o body ganha a classe .dark) */
+body.dark {
+  --bg: #0f172a;
+  --card: #1e293b;
+  --text: #f8fafc;
+  --accent: #38bdf8;
 }
 
-
-/*Formatqação de Menu*/
-
-nav.menu 
-{
-  display: block;
-  text-transform: uppercase;
-
+/* 3. Estilo Base da Página */
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+  transition: background-color 0.3s, color 0.3s;
 }
 
-ul.dados-pessoais
-{
-  list-style: none;
+/* 4. Cabeçalho com Flexbox */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid var(--accent);
+  padding-bottom: 1rem;
 }
 
-dt
-{
-  margin-top: 20px;
-  margin-bottom: 10px;
+/* 5. Botões Interativos */
+button {
+  background-color: var(--accent);
+  color: #ffffff;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: opacity 0.2s;
 }
 
-nav.menu ul 
-{
-    list-style: none;
-    text-transform: uppercase;
-    position: absolute;
-    top: -10px;
-    left: 450px;
+button:hover {
+  opacity: 0.85;
 }
 
-nav.menu li {
-    display: inline-block;
-    background-color: #dddddd;
-    padding: 10px;
-    margin-left: 2;
-    transition: background-color 1s;
-}
-nav.menu li:hover {
-    background-color: #606060;
-}
-nav.menu h1 {
-    display: none;
-}
-nav.menu a{
-    color: #000000;
-    text-decoration: none;
+/* 6. Cartões de Conteúdo */
+.card {
+  background-color: var(--card);
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-top: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
 }
 
-nav.menu a:hover {
-    color: #ffffff;
-    text-decoration: underline;
+/* 7. Área e Etiquetas de Habilidades */
+.skills-container {
+  margin-top: 1rem;
 }
 
-h3
-{
-  margin: 15px;
-  padding: 15px;
+.tag {
+  display: inline-block;
+  background-color: var(--accent);
+  color: #ffffff;
+  padding: 0.2rem 0.6rem;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  margin-right: 0.4rem;
+  margin-bottom: 0.4rem;
 }
-
-img
-{
-  float: left;
-  width: 200px;
-  height: 250px;
-  margin: 10px;
-  border: 40pt solid #ffffff;
-  background-color: #ffffff;
-  box-shadow: 1px 1px 3px rgba(0,0,0,.4);
-    
-}
-
-figcaption
-{
-  clear: both;
-}
-
-#dados-pessoais
-{
-  margin: 2em;
-  padding: 2px;
-  list-style: none;
-  text-align: justify;
-  clear: both;
-  
-}
-
-ul
-{
-  margin-left: 30px;
-}
-
