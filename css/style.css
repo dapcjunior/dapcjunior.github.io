@@ -1,5 +1,6 @@
 /* 1. Variáveis de Cores (Tema Claro padrão) */
-:root {
+:root 
+{
   --bg: #f8fafc;
   --card: #ffffff;
   --text: #0f172a;
@@ -7,7 +8,8 @@
 }
 
 /* 2. Sobrescrita de Variáveis (Quando o body ganha a classe .dark) */
-body.dark {
+body.dark 
+{
   --bg: #0f172a;
   --card: #1e293b;
   --text: #f8fafc;
@@ -15,7 +17,8 @@ body.dark {
 }
 
 /* 3. Estilo Base da Página */
-body {
+body 
+{
   font-family: system-ui, -apple-system, sans-serif;
   background-color: var(--bg);
   color: var(--text);
@@ -26,7 +29,8 @@ body {
 }
 
 /* 4. Cabeçalho com Flexbox */
-header {
+header 
+{
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -35,7 +39,8 @@ header {
 }
 
 /* 5. Botões Interativos */
-button {
+button 
+{
   background-color: var(--accent);
   color: #ffffff;
   border: none;
@@ -46,12 +51,14 @@ button {
   transition: opacity 0.2s;
 }
 
-button:hover {
+button:hover 
+{
   opacity: 0.85;
 }
 
 /* 6. Cartões de Conteúdo */
-.card {
+.card 
+{
   background-color: var(--card);
   padding: 1.5rem;
   border-radius: 8px;
@@ -60,11 +67,13 @@ button:hover {
 }
 
 /* 7. Área e Etiquetas de Habilidades */
-.skills-container {
+.skills-container 
+{
   margin-top: 1rem;
 }
 
-.tag {
+.tag 
+{
   display: inline-block;
   background-color: var(--accent);
   color: #ffffff;

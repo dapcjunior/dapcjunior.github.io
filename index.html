@@ -35,8 +35,10 @@
   </section>
 
   <script>
-    function filtrar(categoria) {
-      document.querySelectorAll('#skills .tag').forEach(tag => {
+    function filtrar(categoria) 
+    {
+      document.querySelectorAll('#skills .tag').forEach(tag => 
+      {
         tag.style.display = (categoria === 'todos' || tag.classList.contains(categoria)) ? 'inline-block' : 'none';
       });
     }
