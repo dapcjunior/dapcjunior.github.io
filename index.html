@@ -4,15 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Dapc Junior | Currículo Interativo</title>
-  <style>
-    :root { --bg: #f8fafc; --card: #ffffff; --text: #0f172a; --accent: #2563eb; }
-    body.dark { --bg: #0f172a; --card: #1e293b; --text: #f8fafc; --accent: #38bdf8; }
-    body { font-family: system-ui, sans-serif; background: var(--bg); color: var(--text); max-width: 800px; margin: 0 auto; padding: 2rem; transition: 0.3s; }
-    header { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid var(--accent); padding-bottom: 1rem; }
-    button { background: var(--accent); color: #fff; border: none; padding: 0.5rem 1rem; border-radius: 6px; cursor: pointer; font-weight: bold; }
-    .card { background: var(--card); padding: 1.5rem; border-radius: 8px; margin-top: 1.5rem; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
-    .tag { display: inline-block; background: var(--accent); color: #fff; padding: 0.2rem 0.6rem; border-radius: 4px; font-size: 0.85rem; margin-right: 0.4rem; }
-  </style>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <header>
@@ -33,7 +25,8 @@
     <button onclick="filtrar('todos')">Todas</button>
     <button onclick="filtrar('front')">Front-end</button>
     <button onclick="filtrar('back')">Back-end</button>
-    <div id="skills" style="margin-top: 1rem;">
+    
+    <div id="skills" class="skills-container">
       <span class="tag front">HTML5</span>
       <span class="tag front">CSS3</span>
       <span class="tag front">JavaScript</span>
